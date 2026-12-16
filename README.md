@@ -1,6 +1,6 @@
 CS at Stanford. I build tools that measure where things go wrong online and in AI systems.
 
-- **Somnivore validation**: tested automated sleep-scoring software, used in many labs, against human scoring. My own idea, built in Python at Stanford's Heller Lab
+- **Sleep-classifier validation**: tested an ML sleep-stage classifier (Somnivore) on 2.0M+ epochs from 47 EEG/EMG recordings. Overall agreement with expert-corrected labels was 93.7% (κ = 0.88), but that hid a failure: REM accuracy fell from 77.9% to 45.7% at the highest drug dose. *Python, Heller Lab*
 - **[lookalike-detector](https://github.com/sathmil/lookalike-detector)**: finds phishing and lookalike domains in Certificate Transparency logs *(in progress)*
 - **[tutoring-eval](https://github.com/sathmil/tutoring-eval)**: tests where LLM judges disagree with human graders on feedback for buggy code *(in progress)*
 
